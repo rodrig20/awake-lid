@@ -43,7 +43,7 @@ noctalia msg plugin rodrig20/awake-lid:awake-lid-service all refresh
 
 ## Notes
 
-The plugin owns the transient user unit `noctalia-awake-lid.service`. It also stops the older `noctalia-lid-guard.service` left by previous versions so only one lid inhibitor stays active.
+The plugin owns the transient user unit `noctalia-awake-lid.service`.
 
 Lid state is read from logind over D-Bus through the `LidClosed` property. `acpid` is not needed.
 
@@ -52,5 +52,5 @@ The saved raw backlight value is written only to `$XDG_RUNTIME_DIR/noctalia-awak
 If Noctalia is unavailable, restore normal lid behavior with:
 
 ```sh
-systemctl --user stop noctalia-awake-lid.service noctalia-lid-guard.service
+systemctl --user stop noctalia-awake-lid.service
 ```

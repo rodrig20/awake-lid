@@ -4,9 +4,8 @@
 -- restored when the lid opens or the mode is disabled.
 
 local UNIT = "noctalia-awake-lid.service"
-local LEGACY_UNIT = "noctalia-lid-guard.service"
 local CHECK_COMMAND = `systemctl --user is-active --quiet {UNIT}`
-local START_COMMAND = `systemctl --user reset-failed {UNIT} >/dev/null 2>&1 || true; systemctl --user stop {LEGACY_UNIT} >/dev/null 2>&1 || true; ` .. table.concat({
+local START_COMMAND = `systemctl --user reset-failed {UNIT} >/dev/null 2>&1 || true; ` .. table.concat({
   `systemd-run --user --quiet --collect --unit={UNIT}`,
   `--description='Noctalia Awake Lid'`,
   `systemd-inhibit --what=handle-lid-switch`,
@@ -14,7 +13,7 @@ local START_COMMAND = `systemctl --user reset-failed {UNIT} >/dev/null 2>&1 || t
   `--why='Keep background jobs running while the laptop lid is closed'`,
   `--mode=block sleep infinity`,
 }, " ")
-local STOP_COMMAND = `systemctl --user stop {UNIT} {LEGACY_UNIT}`
+local STOP_COMMAND = `systemctl --user stop {UNIT}`
 
 local LID_BUS = { "busctl", "get-property", "org.freedesktop.login1", "/org/freedesktop/login1", "org.freedesktop.login1.Manager", "LidClosed" }
 

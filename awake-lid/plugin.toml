@@ -1,8 +1,7 @@
 id = "rodrig20/awake-lid"
 name = "Awake Lid"
-version = "1.0.0"
+version = "1.0.1"
 plugin_api = 24
-min_noctalia = "5.0.0"
 author = "rodrig20"
 license = "MIT"
 icon = "moon"
