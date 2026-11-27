@@ -22,7 +22,7 @@ local function render()
     barWidget.setGlyphColor("tertiary")
     barWidget.setTooltip(if status.dimmed then noctalia.tr("tooltip.dimmed") else noctalia.tr("tooltip.active"))
   else
-    barWidget.setGlyph("sun")
+    barWidget.setGlyph("moon-off")
     barWidget.setGlyphColor("on_surface_variant")
     barWidget.setTooltip(noctalia.tr("tooltip.inactive"))
   end

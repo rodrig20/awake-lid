@@ -10,7 +10,7 @@ local requestId = 0
 local function render()
   local active = status.active == true
   shortcut.setLabel(if active then noctalia.tr("shortcut.active") else noctalia.tr("shortcut.inactive"))
-  shortcut.setIcon("moon", "sun")
+  shortcut.setIcon("moon", "moon-off")
   shortcut.setActive(active)
   shortcut.setEnabled(status.available ~= false and status.busy ~= true)
 end

@@ -24,7 +24,7 @@ Add the `awake-lid` widget to a bar in Noctalia settings, or configure it direct
 type = "rodrig20/awake-lid:awake-lid"
 ```
 
-Left click toggles the mode. Right click refreshes the detected state. The active bar icon is `moon` and the inactive icon is `sun`.
+Left click toggles the mode. Right click refreshes the detected state. The active bar icon is `moon` and the inactive icon is `moon-off`.
 
 The optional Control Center shortcut is added from Settings, then Control Center, then Shortcuts. It uses the same toggle as the bar widget.
 
