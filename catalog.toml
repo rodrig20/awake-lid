@@ -1,0 +1,11 @@
+[[plugin]]
+id = "rodrig20/awake-lid"
+name = "Awake Lid"
+version = "1.0.0"
+plugin_api = 24
+author = "rodrig20"
+license = "MIT"
+icon = "moon"
+description = "Keep background jobs running with the lid closed, then turn the display off and restore brightness when it opens."
+tags = ["bar", "shortcut", "system", "productivity", "utility"]
+dependencies = ["brightnessctl"]
