@@ -1,0 +1,29 @@
+{
+  "title": "Awake Lid",
+  "tooltip": {
+    "active": "Awake Lid is on, closing the lid will not suspend the laptop",
+    "dimmed": "Awake Lid is on and the display is off",
+    "inactive": "Awake Lid is off, click to keep the laptop awake with the lid closed",
+    "changing": "Changing Awake Lid state",
+    "unavailable": "Awake Lid requires systemd"
+  },
+  "shortcut": {
+    "active": "Awake Lid On",
+    "inactive": "Awake Lid Off"
+  },
+  "notification": {
+    "enabled": {
+      "title": "Awake Lid enabled",
+      "body": "Closing the lid will no longer suspend the laptop. The display turns off immediately and the brightness is restored when it opens."
+    },
+    "disabled": {
+      "title": "Awake Lid disabled",
+      "body": "The normal lid close behavior has been restored."
+    }
+  },
+  "error": {
+    "missing_systemd": "systemctl, systemd-run and systemd-inhibit are required.",
+    "command_failed": "The systemd command failed.",
+    "state_mismatch": "The requested state could not be confirmed."
+  }
+}
